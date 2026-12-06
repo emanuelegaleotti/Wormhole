@@ -27,6 +27,8 @@ const originals = keyedEnvs.map((file) => readFileSync(file, 'utf8'))
 try {
   keyedEnvs.forEach((file, i) =>
     writeFileSync(file, originals[i].replace("API_key: ''", `API_key: ${JSON.stringify(apiKey)}`)))
+  // The host and the remotes import lorentz-event-bus from dist/, so build it first
+  execSync('npx ng build lorentz-event-bus', { stdio: 'inherit' })
   for (const { project } of [host, ...remotes]) {
     execSync(`npx ng build ${project} --configuration production --extract-licenses=false`, { stdio: 'inherit' })
   }
