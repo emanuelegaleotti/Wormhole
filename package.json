@@ -23,6 +23,8 @@
     "start:timeline-2019": "ng serve timeline-2019 --port 4019",
     "start:all": "concurrently \"npm run start:wormhole\" \"npm run start:cast\"  \"npm run start:weather\" \"npm run start:cityWeather\" \"npm run start:timeline-1953\" \"npm run start:timeline-1986\" \"npm run start:timeline-2019\"",
     "run:all": "node node_modules/@angular-architects/module-federation/src/server/mf-dev-server.js",
+    "build:firebase": "node scripts/build-firebase.mjs",
+    "deploy": "npm run build:firebase && npx firebase-tools deploy --only hosting:wormhole",
     "compodoc": "npx compodoc -p tsconfig.doc.json"
   },
   "private": true,

@@ -1,14 +1,12 @@
 {
+  "projects": {
+    "default": "emanuele-galeotti-web"
+  },
   "targets": {
-    "wormhole-33eb5": {
+    "emanuele-galeotti-web": {
       "hosting": {
-        "Wormhole": [
-          "wormhole-33eb5"
-        ]
+        "wormhole": ["emanuele-galeotti-wormhole"]
       }
     }
-  },
-  "projects": {
-    "default": "wormhole-33eb5"
   }
 }
