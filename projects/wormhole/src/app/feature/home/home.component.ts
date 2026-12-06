@@ -2,6 +2,7 @@ import { Component } from '@angular/core'
 import { TranslocoDirective } from '@jsverse/transloco'
 import { CardComponent } from '../../shared/card/card.component'
 import { SetComponentDirective } from 'lorentz-event-bus'
+import { environment } from '../../../environments/environment'
 
 @Component({
   selector: 'wormhole-home',
@@ -10,4 +11,6 @@ import { SetComponentDirective } from 'lorentz-event-bus'
   standalone: true,
   imports: [CardComponent, SetComponentDirective, TranslocoDirective]
 })
-export class HomeComponent {}
+export class HomeComponent {
+  readonly remotes = environment.remotes
+}

@@ -1,5 +1,6 @@
 import { loadRemoteModule } from '@angular-architects/module-federation'
 import { Routes } from '@angular/router'
+import { environment } from '../environments/environment'
 
 export const appRoutes: Routes = [
   {
@@ -21,7 +22,7 @@ export const appRoutes: Routes = [
   {
     path: 'cast',
     loadChildren: () => loadRemoteModule({
-      remoteEntry: 'http://localhost:3000/castEntry.js',
+      remoteEntry: environment.remotes.cast,
       remoteName: 'cast',
       exposedModule: './Routes'
     }).then(m => m.CAST_ROUTES)

@@ -3,7 +3,7 @@
   <wormhole-card>
     <h4 card-header>{{t('homepage.weather.title')}}</h4>
     <ng-container [lorentzSetComponent]="'WeatherComponent'"
-                  [remoteUrl]="'http://localhost:3300/weatherEntry.js'"
+                  [remoteUrl]="remotes.weather"
                   [remoteName]="'weather'"
                   ngProjectAs="[card-body]"
     ></ng-container>
@@ -11,7 +11,7 @@
   <wormhole-card>
     <h4 card-header>{{t('homepage.cityWeather.title')}}</h4>
     <ng-container [lorentzSetComponent]="'CityWeatherComponent'"
-                  [remoteUrl]="'http://localhost:3600/cityWeatherEntry.js'"
+                  [remoteUrl]="remotes.cityWeather"
                   [remoteName]="'cityWeather'"
                   ngProjectAs="[card-body]"
     ></ng-container>
@@ -23,7 +23,7 @@
   <wormhole-card class="timeline">
     <h4 card-header>1953</h4>
     <ng-container [lorentzSetComponent]="'Timeline1953Component'"
-                  [remoteUrl]="'http://localhost:3953/timeline1953Entry.js'"
+                  [remoteUrl]="remotes.timeline1953"
                   [remoteName]="'timeline1953'"
                   ngProjectAs="[card-body]"
     ></ng-container>
@@ -31,7 +31,7 @@
   <wormhole-card class="timeline">
     <h4 card-header>1986</h4>
     <ng-container [lorentzSetComponent]="'Timeline1986Component'"
-                  [remoteUrl]="'http://localhost:3986/timeline1986Entry.js'"
+                  [remoteUrl]="remotes.timeline1986"
                   [remoteName]="'timeline1986'"
                   ngProjectAs="[card-body]"
     ></ng-container>
@@ -39,7 +39,7 @@
   <wormhole-card class="timeline">
     <h4 card-header>2019</h4>
     <ng-container [lorentzSetComponent]="'Timeline2019Component'"
-                  [remoteUrl]="'http://localhost:4019/timeline2019Entry.js'"
+                  [remoteUrl]="remotes.timeline2019"
                   [remoteName]="'timeline2019'"
                   ngProjectAs="[card-body]"
     ></ng-container>
